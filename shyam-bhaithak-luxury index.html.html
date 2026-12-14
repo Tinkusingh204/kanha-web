@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shyam Bhaithak, Sabalgarh</title>
+<meta name="claude:search" content="Luxury six-page website for Shyam Bhaithak in Sabalgarh with Home, About, Menu, Gallery, Videos and Contact pages. A full-screen background video plays behind every page, in a black and gold look. Floating buttons for WhatsApp, call, Instagram and Google review.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#0b0907;--glass:rgba(15,12,9,.72);--tx:#f4ead8;--mut:#bba98c;--gold:#d4af37;--gold2:#f3d98b;--bd:rgba(212,175,55,.35)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0907}}
+:root[data-theme="dark"]{--bg:#0b0907}
+html{height:100%}
+*{box-sizing:border-box}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--tx);font-family:Montserrat,system-ui,sans-serif;font-weight:300;line-height:1.75}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.logo{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;letter-spacing:.04em}
+#bg{position:fixed;inset:0;z-index:-2;background:#1a120b}
+#bg video{width:100%;height:100%;object-fit:cover}
+#bg:after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.78))}
+header{position:fixed;top:0;left:0;right:0;z-index:20;padding:calc(12px + env(safe-area-inset-top,0px)) 5% 12px;display:flex;justify-content:space-between;align-items:center;background:linear-gradient(rgba(0,0,0,.85),transparent);backdrop-filter:blur(6px)}
+.logo{font-size:2rem;background:linear-gradient(90deg,#b8860b,#f3d98b,#d4af37,#f3d98b,#b8860b);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite;text-shadow:none}
+@media(max-width:760px){.logo{font-size:1.5rem}}
+@keyframes sh{to{background-position:200% center}}
+.brand{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:clamp(3.4rem,13vw,8.5rem);line-height:.95;letter-spacing:.03em;margin:0 0 6px;background:linear-gradient(90deg,#b8860b,#fff1b8,#d4af37,#fff1b8,#b8860b);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 7s linear infinite;filter:drop-shadow(0 4px 18px rgba(212,175,55,.35))}
+.orn{display:flex;align-items:center;gap:14px;color:var(--gold);letter-spacing:.5em;font-size:.8rem;margin-bottom:20px}
+.orn:before,.orn:after{content:"";height:1px;width:70px;background:var(--gold)}
+.hero h1{font-size:clamp(1.6rem,4.5vw,2.8rem);font-style:italic;color:var(--tx)}
+nav{display:flex;gap:26px;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase}
+nav a{padding:4px 0;border-bottom:1px solid transparent}
+nav a:hover,nav a.on{color:var(--gold);border-color:var(--gold)}
+#burger{display:none;background:none;border:1px solid var(--bd);color:var(--gold);font-size:1.3rem;padding:2px 12px;cursor:pointer}
+@media(max-width:760px){#burger{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#0b0907;padding:18px 5%;gap:14px}nav.open{display:flex}}
+.page{display:none;min-height:100vh;padding:120px 6% 110px;max-width:1150px;margin:auto;animation:f .7s}
+.page.on{display:block}
+@keyframes f{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.eyebrow{color:var(--gold);letter-spacing:.35em;font-size:.72rem;text-transform:uppercase}
+h1{font-size:clamp(2.6rem,8vw,5.6rem);margin:.15em 0;line-height:1.05}
+h2{font-size:clamp(2rem,5vw,3.2rem);margin:.1em 0 .3em;color:var(--gold2)}
+.line{width:70px;height:1px;background:var(--gold);margin:18px 0 26px}
+.hero{min-height:75vh;display:flex;flex-direction:column;justify-content:center}
+.hero p{max-width:540px;color:var(--mut)}
+.btn{display:inline-block;margin:10px 12px 0 0;padding:13px 30px;border:1px solid var(--gold);color:var(--gold2);letter-spacing:.2em;font-size:.75rem;text-transform:uppercase;background:transparent;cursor:pointer;transition:.3s}
+.btn.f,.btn:hover{background:var(--gold);color:#000}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:var(--glass);border:1px solid var(--bd);padding:28px;backdrop-filter:blur(8px)}
+.card h3{margin:0 0 6px;color:var(--gold2);font-size:1.5rem}
+.stat{text-align:center}.stat b{font-family:"Cormorant Garamond",serif;font-size:3rem;color:var(--gold)}
+.menu{display:flex;justify-content:space-between;gap:16px;border-bottom:1px dashed var(--bd);padding:14px 0}
+.menu small{display:block;color:var(--mut)}.menu b{color:var(--gold);white-space:nowrap}
+.tile{aspect-ratio:4/5;border:1px solid var(--bd);background:var(--img),linear-gradient(135deg,#2a1d0f,#0f0b07 60%,#3a2a10);background-size:cover;background-position:center;display:flex;align-items:flex-end;padding:14px;color:var(--mut);font-size:.8rem;transition:.4s}
+.tile:hover{transform:scale(1.03);border-color:var(--gold)}
+.vid{position:relative;aspect-ratio:16/10;border:1px solid var(--bd);cursor:pointer;background:#1a120b;padding:0;width:100%;color:#fff;overflow:hidden}
+.vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.8}
+.vid span{position:absolute;inset:0;display:grid;place-items:center;font-size:2.4rem;color:var(--gold2);text-shadow:0 0 20px #000}
+#modal{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;place-items:center;z-index:60;padding:16px}
+#modal.on{display:grid}#modal video{max-width:100%;max-height:85vh}
+#x{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:20px;font-size:2.2rem;background:none;border:0;color:var(--gold);cursor:pointer}
+.fab{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:10px;z-index:30}
+.fab a{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;font-size:.7rem;font-weight:600;color:#fff;box-shadow:0 4px 16px rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.25)}
+.wa{background:#25d366}.cl{background:#2563eb}.ig{background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af)}.gr{background:#d4af37;color:#000!important}
+.mq{overflow:hidden;border-block:1px solid var(--bd);margin:10px -6vw 70px;padding:14px 0;white-space:nowrap;background:rgba(0,0,0,.5)}
+.mq div{display:inline-block;animation:m 28s linear infinite;font-family:"Cormorant Garamond",serif;font-size:1.5rem;color:var(--gold2);letter-spacing:.15em}
+@keyframes m{to{transform:translateX(-50%)}}
+.blk{margin:0 0 90px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.frame{aspect-ratio:4/5;border:1px solid var(--gold);outline:1px solid var(--bd);outline-offset:12px;background:var(--img),linear-gradient(135deg,#3a2a10,#0f0b07 70%);background-size:cover;background-position:center;margin:12px}
+.num{font-family:"Cormorant Garamond",serif;font-size:3rem;color:var(--gold);opacity:.6;line-height:1}
+.ctr{text-align:center}.ctr .line{margin:18px auto 26px}
+.q{font-family:"Cormorant Garamond",serif;font-size:clamp(1.6rem,4vw,2.6rem);line-height:1.35;color:var(--gold2);font-style:italic;text-align:center;padding:60px 6%;border-block:1px solid var(--bd);background:rgba(0,0,0,.45)}
+.dish{border:1px solid var(--bd);background:var(--glass);overflow:hidden}
+.dish .im{aspect-ratio:4/3;background:var(--img),linear-gradient(135deg,#2a1d0f,#4a3412);background-size:cover;background-position:center}
+.dish div.t{padding:20px}.dish h3{margin:0;color:var(--gold2);font-size:1.5rem}
+.stars{color:var(--gold);font-size:1.8rem;letter-spacing:.3em}
+.cta{text-align:center;padding:70px 6%;border:1px solid var(--gold);outline:1px solid var(--bd);outline-offset:10px;background:rgba(0,0,0,.55)}
+footer{text-align:center;color:var(--mut);font-size:.8rem;margin-top:60px}
+</style>
+</head>
+<body>
+<div id="bg"><video autoplay muted loop playsinline><source src="video/hero.mp4" type="video/mp4"></video></div>
+<header><a class="logo" href="#home">❖ Shyam Bhaithak</a><button id="burger" aria-label="Menu">☰</button>
+<nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#videos">Videos</a><a href="#contact">Contact</a></nav></header>
+
+<main>
+<section class="page on" id="home">
+<div class="hero"><div class="brand">Shyam<br>Bhaithak</div><div class="orn">✦ SABALGARH ✦</div>
+<div class="eyebrow">Sabalgarh ki Shaan · Madhya Pradesh</div>
+<h1>Shahi Swaad,<br>Yaadgaar Pal</h1><div class="line"></div>
+<p>Jahan har thaali ek utsav hai aur har mehmaan ek maharaja. Shyam Bhaithak mein aapka swagat hai, jahan parampara ki khushboo aur shahi mehmaan-nawazi ek hi chhat ke neeche milti hai.</p>
+<div><a class="btn f" href="#menu">Shahi Menu</a><a class="btn" href="#contact">Reserve Karein</a></div></div>
+
+<div class="mq"><div>✦ SHAHI RASOI ✦ ATITHI DEVO BHAVA ✦ UTSAV &amp; CELEBRATIONS ✦ RAJWADI MAHAUL ✦ SWAAD KI VIRASAT ✦ SHAHI RASOI ✦ ATITHI DEVO BHAVA ✦ UTSAV &amp; CELEBRATIONS ✦ RAJWADI MAHAUL ✦ SWAAD KI VIRASAT </div></div>
+
+<div class="blk two"><div><div class="eyebrow">Swagat Hai</div><h2>Ek Virasat, Ek Anubhav</h2><div class="line"></div>
+<p style="color:var(--mut)">Sabalgarh ki mitti mein basi mehmaan-nawazi ki parampara ko hamne ek naye, shahi andaaz mein sajaya hai. Yahan aap sirf bhojan nahi karte, aap ek anubhav jeete hain: mulayam roshni, sunehri sajawat, aur apnepan se bhari seva.</p>
+<p style="color:var(--mut)">Chahe parivaar ke saath ek shaam ho, ya dilon ke kareeb koi utsav, Shyam Bhaithak har pal ko khaas banata hai.</p>
+<a class="btn" href="#about">Hamari Kahani</a></div>
+<div class="frame" style="--img:url(images/g1.jpg)"></div></div>
+
+<div class="blk"><div class="ctr"><div class="eyebrow">Visheshtayein</div><h2>Shahi Thaath ke Chaar Stambh</h2><div class="line"></div></div>
+<div class="grid">
+<div class="card"><div class="num">01</div><h3>Shahi Rasoi</h3>Chuninda masaalon aur taaze saamagri se, aapke samne taiyaar swaad.</div>
+<div class="card"><div class="num">02</div><h3>Rajwadi Mahaul</h3>Sunehri roshni aur sukoon bhari sajawat, jaise kisi mahal ki shaam.</div>
+<div class="card"><div class="num">03</div><h3>Utsav &amp; Samaroh</h3>Janamdin, saalgirah aur parivarik samaroh, har khushi ko mile bhavya manch.</div>
+<div class="card"><div class="num">04</div><h3>Atithi Seva</h3>Mehmaan hamare liye bhagwan samaan, aadar aur apnepan ke saath.</div></div></div>
+
+<div class="blk"><div class="ctr"><div class="eyebrow">Chef's Signature</div><h2>Khaas Vyanjan</h2><div class="line"></div></div>
+<div class="grid">
+<div class="dish"><div class="im" style="--img:url(images/d1.jpg)"></div><div class="t"><h3>Shahi Thaal</h3><small style="color:var(--mut)">Hamari pehchaan, kai swaadon ka sangam.</small></div></div>
+<div class="dish"><div class="im" style="--img:url(images/d2.jpg)"></div><div class="t"><h3>Rajasi Special</h3><small style="color:var(--mut)">Garam masaalon mein pakaa, mann ko chhoone wala.</small></div></div>
+<div class="dish"><div class="im" style="--img:url(images/d3.jpg)"></div><div class="t"><h3>Meetha Pal</h3><small style="color:var(--mut)">Shahi mithaas se bhojan ka sunehra ant.</small></div></div></div></div>
+
+<div class="blk q">“Atithi Devo Bhava”<br><small style="font-size:.9rem;font-style:normal;letter-spacing:.3em;color:var(--mut)">HAMARA VACHAN, HAR MEHMAAN KE LIYE</small></div>
+
+<div class="blk ctr" style="margin-top:90px"><div class="eyebrow">Mehmaanon ki Awaaz</div><h2>Aapka Pyaar, Hamari Pooji</h2><div class="line"></div>
+<div class="stars">★★★★★</div><p style="color:var(--mut);max-width:560px;margin:10px auto 0">Aapki ek chhoti si raay hamein behtar banati hai. Google par apna anubhav batayein.</p>
+<a class="btn f" href="https://search.google.com/local/writereview?placeid=YOUR_PLACE_ID" target="_blank" rel="noopener">★ Google Review</a></div>
+
+<div class="cta"><div class="eyebrow">Nimantran</div><h2>Apna Khaas Shyam Bhaithak Reserve Karein</h2><div class="line" style="margin:18px auto 26px"></div>
+<p style="color:var(--mut);max-width:520px;margin:0 auto">Shyam Bhaithak mein, har shaam ek shahi yaad ban jaati hai.</p>
+<a class="btn f" href="https://wa.me/919999999999?text=Namaste%20Shyam%20Bhaithak" target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn" href="tel:+919999999999">Call Now</a></div>
+</section>
+
+<section class="page" id="about"><div class="eyebrow">Hamari Kahani</div><h2>Parampara se Premium Tak</h2><div class="line"></div>
+<p style="max-width:680px;color:var(--mut)">Shyam Bhaithak ek soch se janma, ki mehmaan-nawazi sirf seva nahi, ek kala hai. Sabalgarh ki dharti par humne ek aisi jagah rachi hai jahan parampara ki garima aur aaj ki sundarta saath chalti hain. Yahan har kona sukoon deta hai, aur har vyanjan ek kahani sunata hai.</p>
+<div class="grid" style="margin-top:30px">
+<div class="card stat"><b>10+</b><br>Saal ka Anubhav</div><div class="card stat"><b>50+</b><br>Khaas Vyanjan</div>
+<div class="card stat"><b>100+</b><br>Events</div><div class="card stat"><b>5000+</b><br>Khush Mehmaan</div></div>
+<div class="grid" style="margin-top:20px">
+<div class="card"><h3>Taaza Swaad</h3>Har order aapke samne taaza taiyaar.</div>
+<div class="card"><h3>Shahi Mahaul</h3>Aaram aur luxury ka behtareen mel.</div>
+<div class="card"><h3>Events &amp; Parties</h3>Birthday, family function aur gatherings.</div></div></section>
+
+<section class="page" id="menu"><div class="eyebrow">Hamara Menu</div><h2>Chuninda Vyanjan</h2><div class="line"></div>
+<div class="grid"><div>
+<h3 style="color:var(--gold)">Starters</h3>
+<div class="menu"><div>Item 1<small>Chhota description</small></div><b>₹120</b></div>
+<div class="menu"><div>Item 2<small>Chhota description</small></div><b>₹150</b></div>
+<div class="menu"><div>Item 3<small>Chhota description</small></div><b>₹180</b></div></div><div>
+<h3 style="color:var(--gold)">Main Course</h3>
+<div class="menu"><div>Item 4<small>Chhota description</small></div><b>₹220</b></div>
+<div class="menu"><div>Item 5<small>Chhota description</small></div><b>₹260</b></div>
+<div class="menu"><div>Item 6<small>Chhota description</small></div><b>₹300</b></div></div><div>
+<h3 style="color:var(--gold)">Desserts &amp; Drinks</h3>
+<div class="menu"><div>Item 7<small>Chhota description</small></div><b>₹90</b></div>
+<div class="menu"><div>Item 8<small>Chhota description</small></div><b>₹110</b></div>
+<div class="menu"><div>Item 9<small>Chhota description</small></div><b>₹140</b></div></div></div></section>
+
+<section class="page" id="gallery"><div class="eyebrow">Gallery</div><h2>Ek Jhalak</h2><div class="line"></div>
+<div class="grid">
+<div class="tile" style="--img:url(images/g1.jpg)">Photo 1</div><div class="tile" style="--img:url(images/g2.jpg)">Photo 2</div>
+<div class="tile" style="--img:url(images/g3.jpg)">Photo 3</div><div class="tile" style="--img:url(images/g4.jpg)">Photo 4</div>
+<div class="tile" style="--img:url(images/g5.jpg)">Photo 5</div><div class="tile" style="--img:url(images/g6.jpg)">Photo 6</div></div></section>
+
+<section class="page" id="videos"><div class="eyebrow">Videos</div><h2>Hamare Pal</h2><div class="line"></div>
+<div class="grid">
+<button class="vid" data-v="video/video1.mp4"><video muted preload="metadata" src="video/video1.mp4#t=0.5"></video><span>▶</span></button>
+<button class="vid" data-v="video/video2.mp4"><video muted preload="metadata" src="video/video2.mp4#t=0.5"></video><span>▶</span></button>
+<button class="vid" data-v="video/video3.mp4"><video muted preload="metadata" src="video/video3.mp4#t=0.5"></video><span>▶</span></button></div></section>
+
+<section class="page" id="contact"><div class="eyebrow">Sampark</div><h2>Hum Se Judein</h2><div class="line"></div>
+<div class="grid">
+<div class="card"><h3>Call / WhatsApp</h3><a href="tel:+919999999999">+91 99999 99999</a><br>
+<a class="btn f" href="tel:+919999999999">Call Now</a><a class="btn" href="https://wa.me/919999999999?text=Namaste%20Shyam%20Bhaithak" target="_blank" rel="noopener">WhatsApp</a></div>
+<div class="card"><h3>Pata &amp; Samay</h3>Shyam Bhaithak, Sabalgarh, Morena, M.P.<br>Roz: 10:00 AM – 10:00 PM<br>
+<a class="btn" href="https://maps.google.com/?q=Sabalgarh+Madhya+Pradesh" target="_blank" rel="noopener">Directions</a></div>
+<div class="card"><h3>Review &amp; Follow</h3>Aapka feedback hamare liye keemti hai.<br>
+<a class="btn f" href="https://search.google.com/local/writereview?placeid=YOUR_PLACE_ID" target="_blank" rel="noopener">★ Google Review</a>
+<a class="btn" href="https://www.instagram.com/YOUR_INSTAGRAM/" target="_blank" rel="noopener">Instagram</a></div></div></section>
+<footer>© 2026 Shyam Bhaithak, Sabalgarh</footer>
+</main>
+
+<div class="fab">
+<a class="gr" href="https://search.google.com/local/writereview?placeid=YOUR_PLACE_ID" target="_blank" rel="noopener" title="Google Review">★</a>
+<a class="ig" href="https://www.instagram.com/YOUR_INSTAGRAM/" target="_blank" rel="noopener" title="Instagram">IG</a>
+<a class="cl" href="tel:+919999999999" title="Call">Call</a>
+<a class="wa" href="https://wa.me/919999999999?text=Namaste%20Shyam%20Bhaithak" target="_blank" rel="noopener" title="WhatsApp">WA</a></div>
+<div id="modal"><button id="x" aria-label="Band karein">×</button><video id="pv" controls playsinline></video></div>
+<script>
+var pages=document.querySelectorAll(".page"),links=document.querySelectorAll("nav a");
+function route(){var h=(location.hash||"#home").slice(1),f=false;
+pages.forEach(function(p){var on=p.id===h;p.classList.toggle("on",on);if(on)f=true});
+if(!f)document.getElementById("home").classList.add("on");
+links.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+h)});
+document.getElementById("nav").classList.remove("open");window.scrollTo(0,0)}
+window.addEventListener("hashchange",route);route();
+document.getElementById("burger").onclick=function(){document.getElementById("nav").classList.toggle("open")};
+var m=document.getElementById("modal"),pv=document.getElementById("pv");
+document.querySelectorAll(".vid").forEach(function(b){b.onclick=function(){pv.src=b.dataset.v;m.classList.add("on");pv.play()}});
+function shut(){pv.pause();pv.removeAttribute("src");m.classList.remove("on")}
+document.getElementById("x").onclick=shut;
+m.onclick=function(e){if(e.target===m)shut()};
+document.onkeydown=function(e){if(e.key==="Escape")shut()};
+</script>
+</body>
+</html>
